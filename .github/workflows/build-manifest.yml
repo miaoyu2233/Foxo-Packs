@@ -1,0 +1,54 @@
+name: Validate and Build Manifest
+
+on:
+  pull_request:
+    paths:
+      - 'packs/**'
+      - 'references/**'
+      - 'scripts/**'
+      - 'manifest.json'
+  push:
+    branches:
+      - main
+    paths:
+      - 'packs/**'
+      - 'references/**'
+      - 'scripts/**'
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate packs on pull request
+        if: github.event_name == 'pull_request'
+        run: python scripts/build_manifest.py --check
+
+      - name: Build manifest on push
+        if: github.event_name == 'push'
+        run: |
+          python scripts/build_manifest.py --write
+          python scripts/build_manifest.py --check
+
+      - name: Commit updated manifest
+        if: github.event_name == 'push'
+        run: |
+          if git diff --quiet -- manifest.json; then
+            echo "manifest.json is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "chore: rebuild manifest.json [skip ci]"
+          git push

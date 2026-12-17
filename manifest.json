@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "repo": "miaoyu2233/Foxo-Packs",
+  "generated_at": "2026-12-17T10:59:06Z",
+  "packs": [
+    {
+      "id": "azur_promilia",
+      "name": "蓝色星原：旅谣 (Azur Promilia JP)",
+      "src_lang": "ja",
+      "dest_lang": "zh-CN",
+      "version": "1.6.2",
+      "updated_at": "2026-12-04",
+      "archetype": "",
+      "description": "《蓝色星原：旅谣》日服专有名词与本地直替词库包（terms 仅保留核心角色、奇波与基础设定供注入 AI 提示词；技能/灵子/装备/料理/奇波特性与因子/家园天赋/因子之果/食材素材工艺品礼盒及界面分类均收录在 entries 中走 0ms 本地配对直替）。",
+      "changelog": "",
+      "terms_count": 528,
+      "entries_count": 1777,
+      "path": "packs/azur_promilia.json",
+      "size_bytes": 453075,
+      "sha256": "281bfb688daef5e8f93539e0e96dd1c950135e7527b5a5138f04633368531713",
+      "min_app_version": "",
+      "reference": {
+        "path": "references/azur_promilia.json",
+        "items_count": 1758,
+        "size_bytes": 794185,
+        "sha256": "6cd57a7893bfa227eba82a7629589d1b3d74fecb8d2e63c2b49081eb19e4d112"
+      }
+    }
+  ]
+}
