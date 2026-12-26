@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo": "miaoyu2233/Foxo-Packs",
-  "generated_at": "2026-12-17T10:59:06Z",
+  "generated_at": "2026-12-26T14:12:02Z",
   "packs": [
     {
       "id": "azur_promilia",
@@ -25,6 +25,23 @@
         "size_bytes": 794185,
         "sha256": "6cd57a7893bfa227eba82a7629589d1b3d74fecb8d2e63c2b49081eb19e4d112"
       }
+    },
+    {
+      "id": "azur_promilia_kr",
+      "name": "蓝色星原：旅谣（韩服）",
+      "src_lang": "ko",
+      "dest_lang": "zh-CN",
+      "version": "1.0.0",
+      "updated_at": "2026-12-26",
+      "archetype": "rpg_action",
+      "description": "《蓝色星原：旅谣》韩服专有名词与高频界面/战斗模板直替词库包（涵盖角色、奇波、世界观阵营、战斗系统、属性装备与常用界面词条）。",
+      "changelog": "首发上线：收录韩服核心专有名词与常用界面/数值模板词条。",
+      "terms_count": 215,
+      "entries_count": 72,
+      "path": "packs/azur_promilia_kr.json",
+      "size_bytes": 17419,
+      "sha256": "605c45329cf2f8ebfbc1726e5079202792bdc6c0b46bd365d58ffa800a4f1977",
+      "min_app_version": ""
     }
   ]
 }
