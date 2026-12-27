@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo": "miaoyu2233/Foxo-Packs",
-  "generated_at": "2026-12-26T14:12:02Z",
+  "generated_at": "2026-12-27T15:57:55Z",
   "packs": [
     {
       "id": "azur_promilia",
@@ -16,8 +16,8 @@
       "terms_count": 528,
       "entries_count": 1777,
       "path": "packs/azur_promilia.json",
-      "size_bytes": 453075,
-      "sha256": "281bfb688daef5e8f93539e0e96dd1c950135e7527b5a5138f04633368531713",
+      "size_bytes": 453118,
+      "sha256": "cf67833193458c03eabaf966092266a5e1424f643fff173ec7a70baba28d3766",
       "min_app_version": "",
       "reference": {
         "path": "references/azur_promilia.json",
@@ -39,8 +39,8 @@
       "terms_count": 215,
       "entries_count": 72,
       "path": "packs/azur_promilia_kr.json",
-      "size_bytes": 17419,
-      "sha256": "605c45329cf2f8ebfbc1726e5079202792bdc6c0b46bd365d58ffa800a4f1977",
+      "size_bytes": 18082,
+      "sha256": "29dbb6d803cd567cfa4ea4d1521c6196eb3f437a7763bd2a38f45ff417fe0390",
       "min_app_version": ""
     }
   ]
